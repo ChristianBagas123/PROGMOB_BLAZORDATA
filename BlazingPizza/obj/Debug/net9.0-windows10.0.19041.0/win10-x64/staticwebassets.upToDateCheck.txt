@@ -1,0 +1,21 @@
+wwwroot\app.css
+wwwroot\img\bacon.jpg
+wwwroot\img\bike.svg
+wwwroot\img\brit.jpg
+wwwroot\img\cheese.jpg
+wwwroot\img\icon-512.png
+wwwroot\img\logo.svg
+wwwroot\img\margherita.jpg
+wwwroot\img\meaty.jpg
+wwwroot\img\mushroom.jpg
+wwwroot\img\pepperoni.jpg
+wwwroot\img\pizza-slice.svg
+wwwroot\img\salad.jpg
+wwwroot\img\user.svg
+wwwroot\index.html
+D:\Blazor DATA\BlazingPizza\BlazingPizza\BlazingPizza\wwwroot\index.html
+D:\Blazor DATA\BlazingPizza\BlazingPizza\BlazingPizza\wwwroot\app.css
+D:\Blazor DATA\BlazingPizza\BlazingPizza\BlazingPizza\wwwroot\img\user.svg
+D:\Blazor DATA\BlazingPizza\BlazingPizza\BlazingPizza\wwwroot\img\pizza-slice.svg
+D:\Blazor DATA\BlazingPizza\BlazingPizza\BlazingPizza\wwwroot\img\logo.svg
+D:\Blazor DATA\BlazingPizza\BlazingPizza\BlazingPizza\wwwroot\img\bike.svg

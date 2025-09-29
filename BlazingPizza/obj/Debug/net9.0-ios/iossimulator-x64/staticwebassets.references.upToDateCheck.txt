@@ -1,0 +1,4 @@
+D:\Project PROGMOB\BlazingPizza\BlazingPizza\BlazingPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\Project PROGMOB\BlazingPizza\BlazingPizza\BlazingPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\Project PROGMOB\BlazingPizza\BlazingPizza\BlazingPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\Project PROGMOB\BlazingPizza\BlazingPizza\BlazingPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json

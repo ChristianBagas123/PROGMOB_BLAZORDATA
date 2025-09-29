@@ -1,0 +1,21 @@
+wwwroot\app.css
+wwwroot\css\bootstrap\bootstrap.min.css
+wwwroot\css\bootstrap\bootstrap.min.css.map
+wwwroot\css\font\quicksand-v8-latin-300.woff
+wwwroot\css\font\quicksand-v8-latin-300.woff2
+wwwroot\css\font\quicksand-v8-latin-500.woff
+wwwroot\css\font\quicksand-v8-latin-500.woff2
+wwwroot\css\font\quicksand-v8-latin-700.woff
+wwwroot\css\font\quicksand-v8-latin-700.woff2
+wwwroot\css\font\quicksand-v8-latin-regular.woff
+wwwroot\css\font\quicksand-v8-latin-regular.woff2
+wwwroot\css\font\quicksand.css
+wwwroot\css\site.css
+wwwroot\favicon.ico
+wwwroot\favicon.png
+D:\Project PROGMOB\BlazingPizza\BlazingPizza\BlazingPizza.Shared\wwwroot\app.css
+D:\Project PROGMOB\BlazingPizza\BlazingPizza\BlazingPizza.Shared\wwwroot\css\bootstrap\bootstrap.min.css
+D:\Project PROGMOB\BlazingPizza\BlazingPizza\BlazingPizza.Shared\wwwroot\css\bootstrap\bootstrap.min.css.map
+D:\Project PROGMOB\BlazingPizza\BlazingPizza\BlazingPizza.Shared\wwwroot\css\font\quicksand.css
+D:\Project PROGMOB\BlazingPizza\BlazingPizza\BlazingPizza.Shared\wwwroot\css\site.css
+D:\Project PROGMOB\BlazingPizza\BlazingPizza\BlazingPizza.Shared\wwwroot\favicon.ico

@@ -1,0 +1,2 @@
+D:\Project PROGMOB\BlazingPizza\BlazingPizza\BlazingPizza\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\BlazingPizza.csproj.AssemblyReference.cache
+D:\Project PROGMOB\BlazingPizza\BlazingPizza\BlazingPizza\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\rpswa.dswa.cache.json

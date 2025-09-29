@@ -1,0 +1,52 @@
+﻿@page "/pizzas"
+@using BlazingPizza.Shared.Data
+@inject PizzaService PizzaService
+
+<h1>Choose your pizza</h1>
+
+@if (pizzas == null)
+{
+    <p><em>Memuat data pizza...</em></p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Pizza Name</th>
+                <th>Description</th>
+                <th>Vegetarian?</th>
+                <th>Vegan?</th>
+                <th>Price</th>
+            </tr>                   
+        </thead>
+        <tbody>
+            @foreach (var pizza in pizzas)
+            {
+                <tr>
+                    <td>@pizza.Name</td>
+                    <td>@pizza.Description</td>
+                    <td>@pizza.Vegan</td>
+                    <td>@pizza.Vegetarian</td>
+                    <td>@pizza.Price</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    List<Pizza> pizzas = new();
+
+    protected override void OnInitialized()
+    {
+        pizzas.AddRange(new List<Pizza>
+        {
+            new Pizza { PizzaId = 1, Name = "Margherita", Description = "", Vegetarian = false, Vegan = false, Price = 14},
+            new Pizza { PizzaId = 2, Name = "Hawaiian", Description = "", Vegetarian = false, Vegan = false, Price = 11,
+            new Pizza { PizzaId = 3, Name = "Fiorentina", Description = "", Vegetarian = false, Vegan = false, Price = 10},
+            new Pizza { PizzaId = 4, Name = "Italiano", Description = "", Vegetarian = false, Vegan = false, Price = 12},
+            new Pizza { PizzaId = 5, Name = "Pepperoni", Description = "", Vegetarian = false, Vegan = false, Price = 14},
+        });
+    }
+}
